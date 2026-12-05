@@ -14,7 +14,6 @@ TaskFlow — веб-приложение для управления задач�
 | `UseCase_TaskFlow.png` | Диаграмма вариантов использования (менеджер и сотрудник) |
 | `Activity_TaskFlow.png` | Диаграмма деятельности: полный workflow задачи |
 | `TaskFlow Dashboard.url` | Ссылка на прототип в Figma |
-| `git-commands.md` | Документация использованных команд Git |
 | `Studiu_individual.docx` | Отчёт по индивидуальной работе |
 | `README.md` | Описание репозитория |
 
