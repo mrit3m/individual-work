@@ -51,7 +51,7 @@ TaskFlow — веб-приложение для управления задач�
 
 ## Макет интерфейса
 
-Прототип с панелью задач и карточкой задачи: [TaskFlow Dashboard в Figma]()
+Прототип с панелью задач и карточкой задачи: [TaskFlow Dashboard в Figma](https://www.figma.com/design/9JIQ62Cw5m4GOCANBaCf5x/Untitled?node-id=12-339&t=byHHYfWodjEcsxII-1)
 
 ## UML-диаграммы
 
